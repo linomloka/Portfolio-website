@@ -1,0 +1,38 @@
+/* Global theme variables and base styles */
+:root {
+  --transition-time: 180ms;
+}
+
+/* Global font */
+body {
+  font-family: 'Roboto', system-ui, -apple-system, 'Segoe UI', 'Helvetica Neue', Arial, sans-serif;
+  box-sizing: border-box;
+}
+
+.light {
+  --bg: hsl(0, 0%, 90%);
+  --text: #0b1220;
+  --muted: #4b5563;
+  background-color: var(--bg);
+  color: var(--text);
+  transition: background-color var(--transition-time) ease, color var(--transition-time) ease;
+}
+
+.dark {
+  --bg: #0b1220;
+  --text: #e6eef8;
+  --muted: #9ca3af;
+  background-color: var(--bg);
+  color: var(--text);
+  transition: background-color var(--transition-time) ease, color var(--transition-time) ease;
+}
+
+/* Ensure common elements inherit theme colors */
+.light a, .dark a {
+  color: inherit;
+}
+
+/* Utility: make full app wrapper stretch and use theme bg */
+.light, .dark {
+  min-height: 100vh;
+}

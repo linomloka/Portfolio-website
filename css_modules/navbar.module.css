@@ -1,0 +1,37 @@
+/*-------------------- NAVBAR ---------------------*/
+.navbar {
+  margin: 0px 15px;
+  display: flex;
+  justify-content: end;
+  gap: 15px;
+  background-color: var(--bg);
+  padding: 10px;
+  border-radius: 7px;
+}
+
+.navbar_buttons {
+  padding: 7px 12px;
+  border-radius: 9px;
+  color: #ffffff;
+  background: linear-gradient(90deg, hsl(262, 78%, 58%), hsl(200, 95%, 45%));
+  border: none;
+  box-shadow: 0 6px 18px rgba(32, 41, 58, 0.24);
+}
+
+.navbar_buttons:hover {
+  cursor: pointer;
+  transform: translateY(-3px);
+  box-shadow: 0 14px 34px rgba(32, 41, 58, 0.32);
+  filter: brightness(1.03);
+}
+
+.navbar_buttons:active {
+  transform: translateY(-1px) scale(0.996);
+}
+
+.navbar_buttons:focus-visible {
+  outline: 3px solid rgba(99,102,241,0.24);
+  outline-offset: 4px;
+}
+
+/* No fixed/positioning styles — navbar follows normal document flow */

@@ -1,0 +1,107 @@
+                            /*-----------------codez-containers------------------*/
+
+.codez_head {
+    text-align: center;
+}
+
+.codez_main {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    justify-content: center;
+    max-width: 90%;
+    margin: 0px auto;
+    gap: 20px;
+    margin-bottom: 100px;
+}
+
+.codez_child1 {
+    display: flex;
+    flex-direction: column;
+    text-align: center; 
+    padding: 20px;
+    border-radius: 8px;
+}
+
+.codez_child2 {
+    display: flex;
+    flex-direction: column;
+    text-align: center;
+    padding: 20px;
+    border-radius: 8px;
+    color: var(--text);
+}
+
+.codez_child2 h1 {
+    margin: 0;
+    font-size: clamp(1.1rem, 2.6vw, 1.35rem);
+}
+
+.card_text {
+    margin-top: 12px;
+    font-size: clamp(0.9rem, 1.6vw, 1rem);
+    line-height: 1.45;
+    text-align: center;
+    max-width: 36ch;
+    margin-left: auto;
+    margin-right: auto;
+    opacity: 0.95;
+}
+                              /*-----------------codez-components------------------*/
+
+.html {
+    background: linear-gradient(135deg, hsl(12, 77%, 50%), hsl(18, 87%, 60%));
+}
+.html:hover {
+    transition: all 0.3s ease;
+    transform: translateY(-3px);
+    cursor: pointer;
+    background: linear-gradient(135deg, hsl(12, 77%, 45%), hsl(18, 87%, 55%));
+}
+
+.css{
+    background-color: hsl(270, 50%, 55%);
+}
+.css:hover {
+    transition: all 0.3s ease;
+    transform: translateY(-3px);
+    cursor: pointer;
+    background-color: hsl(270, 50%, 45%);
+}
+
+.react{
+    background-color: hsl(192, 95%, 68%);
+}
+.react:hover {
+    transition: all 0.3s ease;
+    transform: translateY(-3px);
+    cursor: pointer;
+    background-color: hsl(192, 95%, 60%);
+}
+
+.python{
+    background: linear-gradient(135deg,  hsl(207, 51%, 40%), hsl(47, 100%, 50%));
+}
+.python:hover {
+    transition: all 0.3s ease;
+    transform: translateY(-3px);
+    cursor: pointer;
+    background: linear-gradient(135deg,  hsl(207, 51%, 35%), hsl(47, 100%, 45%));
+}
+
+.codez_main_dark .codez_child2 {
+    box-shadow: 0 8px 20px rgba(2,6,23,0.6);
+    border: 1px solid rgba(255,255,255,0.03);
+    transition: box-shadow 220ms ease, transform 160ms ease;
+}
+.codez_main_dark .codez_child2:hover {
+    box-shadow: 0 14px 36px rgba(2,6,23,0.72);
+}
+
+@media (max-width: 640px) {
+    .codez_main {
+        grid-template-columns: 1fr;
+    }
+    .codez_child2 {
+        padding: 30px;
+    }
+}
